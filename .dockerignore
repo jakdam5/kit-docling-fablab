@@ -1,0 +1,7 @@
+# Tes documents et résultats ne doivent jamais entrer dans une construction d'image.
+entree/
+sortie/
+journal-maj.md
+versions.env.precedente
+*.md
+!exemples/

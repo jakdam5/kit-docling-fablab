@@ -1,0 +1,27 @@
+{
+ "01-texte-simple": {
+  "docling": {
+   "mots": 100.0,
+   "nombres": 100.0,
+   "accents": 100.0,
+   "signes": 81.8
+  }
+ },
+ "02-texte-tableau": {
+  "docling": {
+   "mots": 100.0,
+   "nombres": 100.0,
+   "accents": 100.0,
+   "signes": 86.7,
+   "tableau": 80.0
+  }
+ },
+ "03-scan": {
+  "docling": {
+   "mots": 100.0,
+   "nombres": 100.0,
+   "accents": 100.0,
+   "signes": 100.0
+  }
+ }
+}
