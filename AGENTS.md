@@ -12,7 +12,8 @@
 - Expliquer simplement, en français.
 
 ## Où regarder
-- `LISEZMOI.md` : installation et usage.
+- `README.md` : présentation, installation et usage, limites.
+- `docs/schema-conversion.excalidraw` : schéma du fonctionnement.
 - `lib.sh` : lancement isolé du conteneur. `convertir.sh`, `convertir-tout.sh` : conversion.
 - `verifier-isolement.sh` : preuve de l'absence de réseau.
 - `docling/` : `Dockerfile` et correcteurs (`forme_pdf.py`, `forme_docx.py`, `tableur.py`, `ameliorer.py`).

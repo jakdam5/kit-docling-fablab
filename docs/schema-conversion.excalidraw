@@ -1,0 +1,1053 @@
+{
+ "type": "excalidraw",
+ "version": 2,
+ "source": "hermes-agent",
+ "elements": [
+  {
+   "type": "text",
+   "id": "titre",
+   "x": 40,
+   "y": 20,
+   "width": 739.2,
+   "height": 35.0,
+   "text": "Conversion d'un document en Markdown, en local",
+   "originalText": "Conversion d'un document en Markdown, en local",
+   "fontSize": 28,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "text",
+   "id": "stitre",
+   "x": 40,
+   "y": 58,
+   "width": 732.6,
+   "height": 22.5,
+   "text": "Tout se passe sur la machine. Rien ne sort : la boîte n'a pas de carte réseau.",
+   "originalText": "Tout se passe sur la machine. Rien ne sort : la boîte n'a pas de carte réseau.",
+   "fontSize": 18,
+   "fontFamily": 2,
+   "strokeColor": "#495057",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "rectangle",
+   "id": "zone",
+   "x": 40,
+   "y": 100,
+   "width": 1220,
+   "height": 880,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#f8f9fa",
+   "fillStyle": "solid",
+   "strokeColor": "#e03131",
+   "strokeStyle": "dashed",
+   "strokeWidth": 2
+  },
+  {
+   "type": "text",
+   "id": "zone_l",
+   "x": 60,
+   "y": 110,
+   "width": 405.90000000000003,
+   "height": 22.5,
+   "text": "Boîte Docker SANS réseau (--network none)",
+   "originalText": "Boîte Docker SANS réseau (--network none)",
+   "fontSize": 18,
+   "fontFamily": 2,
+   "strokeColor": "#c92a2a",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "rectangle",
+   "id": "doc",
+   "x": 500,
+   "y": 145,
+   "width": 300,
+   "height": 75,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#a5d8ff",
+   "fillStyle": "solid",
+   "strokeColor": "#1e1e1e",
+   "boundElements": [
+    {
+     "id": "t_doc",
+     "type": "text"
+    },
+    {
+     "id": "a_doc",
+     "type": "arrow"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "t_doc",
+   "x": 508,
+   "y": 153,
+   "width": 284,
+   "height": 59,
+   "text": "1. Ton document\n(convertir.sh ou dossier entree/)",
+   "originalText": "1. Ton document\n(convertir.sh ou dossier entree/)",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "doc",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "diamond",
+   "id": "fmt",
+   "x": 560,
+   "y": 245,
+   "width": 180,
+   "height": 110,
+   "backgroundColor": "#fff3bf",
+   "fillStyle": "solid",
+   "boundElements": [
+    {
+     "id": "t_fmt",
+     "type": "text"
+    },
+    {
+     "id": "a_doc",
+     "type": "arrow"
+    },
+    {
+     "id": "a_pdf",
+     "type": "arrow"
+    },
+    {
+     "id": "a_word",
+     "type": "arrow"
+    },
+    {
+     "id": "a_xls",
+     "type": "arrow"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "t_fmt",
+   "x": 590,
+   "y": 275,
+   "width": 120,
+   "height": 50,
+   "text": "Quel\nformat ?",
+   "originalText": "Quel\nformat ?",
+   "fontSize": 18,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "fmt",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "rectangle",
+   "id": "pdf2",
+   "x": 70,
+   "y": 420,
+   "width": 360,
+   "height": 165,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#d0bfff",
+   "fillStyle": "solid",
+   "strokeColor": "#1e1e1e",
+   "boundElements": [
+    {
+     "id": "t_pdf2",
+     "type": "text"
+    },
+    {
+     "id": "a_pdf",
+     "type": "arrow"
+    },
+    {
+     "id": "a_p1",
+     "type": "arrow"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "t_pdf2",
+   "x": 78,
+   "y": 428,
+   "width": 344,
+   "height": 149,
+   "text": "2. Docling lit le PDF\n- prend le texte du PDF\n  (lecture OCR Tesseract si c'est un scan)\n- petits modèles de vision :\n  repèrent titres, paragraphes, tableaux\n  (ils n'écrivent aucun mot)",
+   "originalText": "2. Docling lit le PDF\n- prend le texte du PDF\n  (lecture OCR Tesseract si c'est un scan)\n- petits modèles de vision :\n  repèrent titres, paragraphes, tableaux\n  (ils n'écrivent aucun mot)",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "pdf2",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "rectangle",
+   "id": "word2",
+   "x": 470,
+   "y": 420,
+   "width": 360,
+   "height": 165,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#d0bfff",
+   "fillStyle": "solid",
+   "strokeColor": "#1e1e1e",
+   "boundElements": [
+    {
+     "id": "t_word2",
+     "type": "text"
+    },
+    {
+     "id": "a_word",
+     "type": "arrow"
+    },
+    {
+     "id": "a_w1",
+     "type": "arrow"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "t_word2",
+   "x": 478,
+   "y": 428,
+   "width": 344,
+   "height": 149,
+   "text": "2. Docling lit le Word\ndirectement dans le fichier\n(aucun modèle d'IA ici)",
+   "originalText": "2. Docling lit le Word\ndirectement dans le fichier\n(aucun modèle d'IA ici)",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "word2",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "rectangle",
+   "id": "xls2",
+   "x": 870,
+   "y": 420,
+   "width": 360,
+   "height": 165,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#ffd8a8",
+   "fillStyle": "solid",
+   "strokeColor": "#1e1e1e",
+   "boundElements": [
+    {
+     "id": "t_xls2",
+     "type": "text"
+    },
+    {
+     "id": "a_xls",
+     "type": "arrow"
+    },
+    {
+     "id": "a_x",
+     "type": "arrow"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "t_xls2",
+   "x": 878,
+   "y": 428,
+   "width": 344,
+   "height": 149,
+   "text": "2. tableur.py lit le classeur\n(Docling n'est pas utilisé)\nfeuilles, montants en €, dates,\ncellules fusionnées, formules calculées",
+   "originalText": "2. tableur.py lit le classeur\n(Docling n'est pas utilisé)\nfeuilles, montants en €, dates,\ncellules fusionnées, formules calculées",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "xls2",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "rectangle",
+   "id": "brouillon",
+   "x": 70,
+   "y": 615,
+   "width": 360,
+   "height": 60,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#e9ecef",
+   "fillStyle": "solid",
+   "strokeColor": "#1e1e1e",
+   "boundElements": [
+    {
+     "id": "t_brouillon",
+     "type": "text"
+    },
+    {
+     "id": "a_p1",
+     "type": "arrow"
+    },
+    {
+     "id": "a_p2",
+     "type": "arrow"
+    }
+   ],
+   "strokeStyle": "dashed"
+  },
+  {
+   "type": "text",
+   "id": "t_brouillon",
+   "x": 78,
+   "y": 623,
+   "width": 344,
+   "height": 44,
+   "text": "Brouillon Markdown + plan des blocs",
+   "originalText": "Brouillon Markdown + plan des blocs",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "brouillon",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "rectangle",
+   "id": "pdf3",
+   "x": 70,
+   "y": 705,
+   "width": 360,
+   "height": 125,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#ffd8a8",
+   "fillStyle": "solid",
+   "strokeColor": "#1e1e1e",
+   "boundElements": [
+    {
+     "id": "t_pdf3",
+     "type": "text"
+    },
+    {
+     "id": "a_p2",
+     "type": "arrow"
+    },
+    {
+     "id": "a_p3",
+     "type": "arrow"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "t_pdf3",
+   "x": 78,
+   "y": 713,
+   "width": 344,
+   "height": 109,
+   "text": "3. forme_pdf.py : remise en page\nblocs côte à côte en tableau, en-têtes\nrépétés retirés, colonnes, niveaux de titres,\ncases à cocher, échéancier revérifié",
+   "originalText": "3. forme_pdf.py : remise en page\nblocs côte à côte en tableau, en-têtes\nrépétés retirés, colonnes, niveaux de titres,\ncases à cocher, échéancier revérifié",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "pdf3",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "rectangle",
+   "id": "word3",
+   "x": 470,
+   "y": 705,
+   "width": 360,
+   "height": 125,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#ffd8a8",
+   "fillStyle": "solid",
+   "strokeColor": "#1e1e1e",
+   "boundElements": [
+    {
+     "id": "t_word3",
+     "type": "text"
+    },
+    {
+     "id": "a_w1",
+     "type": "arrow"
+    },
+    {
+     "id": "a_w3",
+     "type": "arrow"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "t_word3",
+   "x": 478,
+   "y": 713,
+   "width": 344,
+   "height": 109,
+   "text": "3. forme_docx.py\ntitres faits « à la main »,\npuces en vraie liste",
+   "originalText": "3. forme_docx.py\ntitres faits « à la main »,\npuces en vraie liste",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "word3",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "rectangle",
+   "id": "fin",
+   "x": 70,
+   "y": 865,
+   "width": 760,
+   "height": 85,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#ffd8a8",
+   "fillStyle": "solid",
+   "strokeColor": "#1e1e1e",
+   "boundElements": [
+    {
+     "id": "t_fin",
+     "type": "text"
+    },
+    {
+     "id": "a_p3",
+     "type": "arrow"
+    },
+    {
+     "id": "a_w3",
+     "type": "arrow"
+    },
+    {
+     "id": "a_fin",
+     "type": "arrow"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "t_fin",
+   "x": 78,
+   "y": 873,
+   "width": 744,
+   "height": 69,
+   "text": "4. ameliorer.py : finitions\nligatures « fi/fl » perdues, mots coupés en fin de ligne, « 1 er » -> « 1er »",
+   "originalText": "4. ameliorer.py : finitions\nligatures « fi/fl » perdues, mots coupés en fin de ligne, « 1 er » -> « 1er »",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "fin",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "rectangle",
+   "id": "res",
+   "x": 420,
+   "y": 1015,
+   "width": 460,
+   "height": 100,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#b2f2bb",
+   "fillStyle": "solid",
+   "strokeColor": "#1e1e1e",
+   "boundElements": [
+    {
+     "id": "t_res",
+     "type": "text"
+    },
+    {
+     "id": "a_fin",
+     "type": "arrow"
+    },
+    {
+     "id": "a_x",
+     "type": "arrow"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "t_res",
+   "x": 428,
+   "y": 1023,
+   "width": 444,
+   "height": 84,
+   "text": "5. Résultat dans sortie/<nom>/\n<nom>.md  +  docling-brut.md (pour comparer)\n+  corrections.txt (comptages)",
+   "originalText": "5. Résultat dans sortie/<nom>/\n<nom>.md  +  docling-brut.md (pour comparer)\n+  corrections.txt (comptages)",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "res",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "arrow",
+   "id": "a_doc",
+   "x": 650,
+   "y": 220,
+   "width": 0,
+   "height": 25,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     25
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e1e1e",
+   "strokeWidth": 2,
+   "boundElements": [],
+   "startBinding": {
+    "elementId": "doc",
+    "focus": 0,
+    "gap": 4
+   },
+   "endBinding": {
+    "elementId": "fmt",
+    "focus": 0,
+    "gap": 4
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a_pdf",
+   "x": 560,
+   "y": 300,
+   "width": 310,
+   "height": 120,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     -310,
+     120
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e1e1e",
+   "strokeWidth": 2,
+   "boundElements": [
+    {
+     "id": "t_a_pdf",
+     "type": "text"
+    }
+   ],
+   "startBinding": {
+    "elementId": "fmt",
+    "focus": 0,
+    "gap": 4
+   },
+   "endBinding": {
+    "elementId": "pdf2",
+    "focus": 0,
+    "gap": 4
+   }
+  },
+  {
+   "type": "text",
+   "id": "t_a_pdf",
+   "x": 345.0,
+   "y": 348.0,
+   "width": 120,
+   "height": 22,
+   "text": "PDF / image",
+   "originalText": "PDF / image",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "a_pdf",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "arrow",
+   "id": "a_word",
+   "x": 650,
+   "y": 355,
+   "width": 0,
+   "height": 65,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     65
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e1e1e",
+   "strokeWidth": 2,
+   "boundElements": [
+    {
+     "id": "t_a_word",
+     "type": "text"
+    }
+   ],
+   "startBinding": {
+    "elementId": "fmt",
+    "focus": 0,
+    "gap": 4
+   },
+   "endBinding": {
+    "elementId": "word2",
+    "focus": 0,
+    "gap": 4
+   }
+  },
+  {
+   "type": "text",
+   "id": "t_a_word",
+   "x": 590.0,
+   "y": 375.5,
+   "width": 120,
+   "height": 22,
+   "text": "Word",
+   "originalText": "Word",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "a_word",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "arrow",
+   "id": "a_xls",
+   "x": 740,
+   "y": 300,
+   "width": 310,
+   "height": 120,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     310,
+     120
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e1e1e",
+   "strokeWidth": 2,
+   "boundElements": [
+    {
+     "id": "t_a_xls",
+     "type": "text"
+    }
+   ],
+   "startBinding": {
+    "elementId": "fmt",
+    "focus": 0,
+    "gap": 4
+   },
+   "endBinding": {
+    "elementId": "xls2",
+    "focus": 0,
+    "gap": 4
+   }
+  },
+  {
+   "type": "text",
+   "id": "t_a_xls",
+   "x": 835.0,
+   "y": 348.0,
+   "width": 120,
+   "height": 22,
+   "text": "Excel",
+   "originalText": "Excel",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "center",
+   "verticalAlign": "middle",
+   "containerId": "a_xls",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "arrow",
+   "id": "a_p1",
+   "x": 250,
+   "y": 585,
+   "width": 0,
+   "height": 30,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e1e1e",
+   "strokeWidth": 2,
+   "boundElements": [],
+   "startBinding": {
+    "elementId": "pdf2",
+    "focus": 0,
+    "gap": 4
+   },
+   "endBinding": {
+    "elementId": "brouillon",
+    "focus": 0,
+    "gap": 4
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a_p2",
+   "x": 250,
+   "y": 675,
+   "width": 0,
+   "height": 30,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     30
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e1e1e",
+   "strokeWidth": 2,
+   "boundElements": [],
+   "startBinding": {
+    "elementId": "brouillon",
+    "focus": 0,
+    "gap": 4
+   },
+   "endBinding": {
+    "elementId": "pdf3",
+    "focus": 0,
+    "gap": 4
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a_w1",
+   "x": 650,
+   "y": 585,
+   "width": 0,
+   "height": 120,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     120
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e1e1e",
+   "strokeWidth": 2,
+   "boundElements": [],
+   "startBinding": {
+    "elementId": "word2",
+    "focus": 0,
+    "gap": 4
+   },
+   "endBinding": {
+    "elementId": "word3",
+    "focus": 0,
+    "gap": 4
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a_p3",
+   "x": 250,
+   "y": 830,
+   "width": 0,
+   "height": 35,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     35
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e1e1e",
+   "strokeWidth": 2,
+   "boundElements": [],
+   "startBinding": {
+    "elementId": "pdf3",
+    "focus": 0,
+    "gap": 4
+   },
+   "endBinding": {
+    "elementId": "fin",
+    "focus": 0,
+    "gap": 4
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a_w3",
+   "x": 650,
+   "y": 830,
+   "width": 0,
+   "height": 35,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     35
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e1e1e",
+   "strokeWidth": 2,
+   "boundElements": [],
+   "startBinding": {
+    "elementId": "word3",
+    "focus": 0,
+    "gap": 4
+   },
+   "endBinding": {
+    "elementId": "fin",
+    "focus": 0,
+    "gap": 4
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a_fin",
+   "x": 450,
+   "y": 950,
+   "width": 0,
+   "height": 65,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     65
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e1e1e",
+   "strokeWidth": 2,
+   "boundElements": [],
+   "startBinding": {
+    "elementId": "fin",
+    "focus": 0,
+    "gap": 4
+   },
+   "endBinding": {
+    "elementId": "res",
+    "focus": 0,
+    "gap": 4
+   }
+  },
+  {
+   "type": "arrow",
+   "id": "a_x",
+   "x": 1050,
+   "y": 585,
+   "width": 170,
+   "height": 480,
+   "points": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     480
+    ],
+    [
+     -170,
+     480
+    ]
+   ],
+   "endArrowhead": "arrow",
+   "strokeColor": "#1e1e1e",
+   "strokeWidth": 2,
+   "boundElements": [],
+   "startBinding": {
+    "elementId": "xls2",
+    "focus": 0,
+    "gap": 4
+   },
+   "endBinding": {
+    "elementId": "res",
+    "focus": 0,
+    "gap": 4
+   }
+  },
+  {
+   "type": "rectangle",
+   "id": "ia",
+   "x": 1290,
+   "y": 420,
+   "width": 360,
+   "height": 300,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#fff3bf",
+   "fillStyle": "solid",
+   "strokeColor": "#1e1e1e",
+   "boundElements": [
+    {
+     "id": "t_ia",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "t_ia",
+   "x": 1298,
+   "y": 428,
+   "width": 344,
+   "height": 284,
+   "text": "Où est l'IA ?\n\nSeulement dans Docling (étape 2 des PDF) :\npetits modèles de vision, installés\ndans l'image, hors ligne. Ils repèrent\nla mise en page ; ils n'inventent pas\nde texte.\n\nÉtapes 3 et 4 : règles fixes, testées,\nsans IA. Aucun mot réécrit.",
+   "originalText": "Où est l'IA ?\n\nSeulement dans Docling (étape 2 des PDF) :\npetits modèles de vision, installés\ndans l'image, hors ligne. Ils repèrent\nla mise en page ; ils n'inventent pas\nde texte.\n\nÉtapes 3 et 4 : règles fixes, testées,\nsans IA. Aucun mot réécrit.",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "left",
+   "verticalAlign": "middle",
+   "containerId": "ia",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "rectangle",
+   "id": "net",
+   "x": 1290,
+   "y": 750,
+   "width": 360,
+   "height": 130,
+   "roundness": {
+    "type": 3
+   },
+   "backgroundColor": "#ffc9c9",
+   "fillStyle": "solid",
+   "strokeColor": "#1e1e1e",
+   "boundElements": [
+    {
+     "id": "t_net",
+     "type": "text"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "id": "t_net",
+   "x": 1298,
+   "y": 758,
+   "width": 344,
+   "height": 114,
+   "text": "Internet : seulement pour construire\nla boîte (construire.sh),\njamais avec les documents.",
+   "originalText": "Internet : seulement pour construire\nla boîte (construire.sh),\njamais avec les documents.",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#1e1e1e",
+   "textAlign": "left",
+   "verticalAlign": "middle",
+   "containerId": "net",
+   "autoResize": true,
+   "lineHeight": 1.25
+  },
+  {
+   "type": "text",
+   "id": "leg",
+   "x": 40,
+   "y": 1135,
+   "width": 1108.8000000000002,
+   "height": 20.0,
+   "text": "Couleurs :  bleu = ton document  ·  violet = Docling (outil IBM)  ·  orange = correcteurs ajoutés le 10/12  ·  vert = résultat",
+   "originalText": "Couleurs :  bleu = ton document  ·  violet = Docling (outil IBM)  ·  orange = correcteurs ajoutés le 10/12  ·  vert = résultat",
+   "fontSize": 16,
+   "fontFamily": 2,
+   "strokeColor": "#495057",
+   "autoResize": true,
+   "lineHeight": 1.25
+  }
+ ],
+ "appState": {
+  "viewBackgroundColor": "#ffffff"
+ },
+ "files": {}
+}

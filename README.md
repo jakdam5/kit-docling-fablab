@@ -4,6 +4,37 @@ Ce kit convertit des PDF, des fichiers Word (.docx) et Excel (.xlsx) en Markdown
 
 **Principe :** Internet sert seulement à *construire* l'image Docker. Chaque conversion se fait ensuite dans un conteneur **sans réseau** (`--network none`, système en lecture seule, aucun droit). Aucun document ne sort de la machine.
 
+Schéma du fonctionnement : `docs/schema-conversion.excalidraw`, à ouvrir sur [excalidraw.com](https://excalidraw.com) (menu > Ouvrir) ou dans Obsidian avec l'extension Excalidraw.
+
+## Présenter le kit en deux minutes
+
+1. Docling convertit PDF, Word et images en Markdown, le format le plus simple à donner à une IA locale (RAG).
+2. Pour un **scan**, il lit le texte avec l'OCR **Tesseract, en français**.
+3. De petits modèles de vision repèrent la mise en page et les tableaux. Ils sont déjà entraînés, tournent hors ligne et n'écrivent pas de texte.
+4. Des **correcteurs à règles fixes** (sans IA) remettent ensuite en forme : c'est ce qui fait passer la fidélité de 54-82 % à 99-100 % sur nos documents de test.
+5. Tout est téléchargé **une fois**, à la construction. Ensuite, chaque conversion tourne **sans réseau**, et on le prouve (`verifier-isolement.sh`).
+
+### Si Docling tourne déjà sur la machine : réglages à vérifier
+
+Première question : **comment Docling est-il lancé ici** (commande, Docker, docling-serve) ?
+
+| Réglage | Pourquoi | Ligne de commande | docling-serve (à vérifier sur `/docs`) |
+|---|---|---|---|
+| Langue OCR : français | sinon liste par défaut, lecture moins bonne | `--ocr-lang fra` | `ocr_lang` |
+| Moteur OCR : Tesseract | choisi pour le français | `--ocr-engine tesseract` | `ocr_engine` |
+| Scans : relire toute la page | le mode par zones a inventé des mots | `--ocr-mode full_page` | proche de `force_ocr` (à tester) |
+| Modèles préchargés, hors ligne | plus aucun téléchargement à l'usage | `--artifacts-path <dossier>` + `HF_HUB_OFFLINE=1` | variables du conteneur |
+| Appareil de calcul | processeur ici ; GPU **non testé** | `--device cpu` (ou `cuda`) | à vérifier |
+| Titres hiérarchisés | sinon tous les titres en `##` | `--heading-hierarchy` | à vérifier |
+
+Les correcteurs du dossier `docling/` lisent le JSON de Docling **2.156.0** : avec une autre version, les tester d'abord sur les exemples.
+
+### À ne pas affirmer
+
+- Un gain de vitesse avec un GPU : non mesuré.
+- Que Docling est meilleur qu'un autre outil (PyMuPDF4LLM…) : non comparé de façon chiffrée.
+- Que les correcteurs marchent sur toutes les mises en page : réglés sur peu de documents.
+
 ## Prérequis
 
 - Une machine Linux avec **Docker utilisable sans sudo** (`docker ps` doit marcher).
